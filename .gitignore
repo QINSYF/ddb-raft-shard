@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 运行时数据（每次运行都会重建，不入库）
+data/
+_tmp/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地证据临时文件（保留 evidence/ 里的正式产物）
+evidence/**/*.tmp
