@@ -1,0 +1,11 @@
+host: LAPTOP-2691DIDN
+os: Windows 11 (10.0.26300)
+cpu: AMD Ryzen 9 8940HX with Radeon Graphics
+cpu_count: 32
+python: 3.12.14
+python_impl: CPython
+seed: 20261026
+experiment: E1_leader_crash
+started_at: 2026-12-04 20:45:51
+duration_s: 97.99
+injection_params: {'runs': 5, 'keys_per_run': 200, 'replicas': 5, 'put_timeout_s': 5.0, 'election_timeout_ms': 150.0, 'heartbeat_interval_ms': 30.0}

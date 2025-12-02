@@ -1,0 +1,31 @@
+[
+  {
+    "case": "场景1 旧任期条目 + 只有副本计数（正确实现）",
+    "prefix": "(1,1)(1,2)(1,3), no term-2 entry",
+    "commit_index": 0,
+    "committed": false,
+    "correct": true
+  },
+  {
+    "case": "场景1 追加当前任期 NOOP 后再提交",
+    "prefix": "(1,1)(1,2)(1,3)(2,4) replicated to majority",
+    "commit_index": 4,
+    "committed": true,
+    "correct": true
+  },
+  {
+    "case": "场景2 只看副本计数（错误实现）",
+    "prefix": "n3=(1,1)(1,2)(1,3), n1=(1,1)(1,2)(1,3), n2=(1,1)(1,2*)",
+    "commit_index": 2,
+    "committed": true,
+    "correct": false,
+    "control": true
+  },
+  {
+    "case": "场景2 同样前缀（正确实现）",
+    "prefix": "n3=(1,1)(1,2)(1,3), match=[2,0] majority=2",
+    "commit_index": 0,
+    "committed": false,
+    "correct": true
+  }
+]

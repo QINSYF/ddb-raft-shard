@@ -1,0 +1,6 @@
+run,election_ms,catchup_ms,durability_ok,puts,reads
+0,641.0,63.0,True,200,200
+1,437.0,78.0,True,200,200
+2,281.0,32.0,True,200,200
+3,328.0,47.0,True,200,200
+4,312.0,62.0,True,200,200

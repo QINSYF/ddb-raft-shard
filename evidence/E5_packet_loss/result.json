@@ -1,0 +1,100 @@
+{
+  "exp_id": "E5",
+  "name": "packet_loss",
+  "passed": true,
+  "criterion": "20% 丢包下全部已确认写入 100% 保留，且集群在 30 s 内恢复单一 Leader；记录重传/回退次数",
+  "data": {
+    "injection": {
+      "loss": 0.2,
+      "ops": 150,
+      "timeout_s": 5.0,
+      "replicas": 5
+    },
+    "acked_writes": 150,
+    "unacked_writes": 0,
+    "missing_after_acked": 0,
+    "single_leader": true,
+    "single_leader_ms": 12125.0,
+    "max_term": 1,
+    "base_term": 1,
+    "next_index_backtracks": 0,
+    "faults": {
+      "messages_sent": 2728,
+      "messages_dropped_by_loss": 534,
+      "messages_dropped_by_partition": 0,
+      "messages_dropped_target_down": 0,
+      "messages_dropped_by_drop_first": 0,
+      "messages_delayed": 2194,
+      "injected_delay_total_ms": 4442.507
+    },
+    "summary": {
+      "loss": 0.2,
+      "ops": 150,
+      "acked_writes": 150,
+      "unacked_writes": 0,
+      "unacked_reasons": {},
+      "unacked_samples": [],
+      "reads_sampled": 30,
+      "reads_ok": 30,
+      "client_failures": 0,
+      "missing_after_log": [],
+      "durability_ratio": 1.0,
+      "single_leader": true,
+      "single_leader_ms": 12125.0,
+      "max_term": 1,
+      "terms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "base_term": 1,
+      "term_within_bound": true,
+      "next_index_backtracks": 0,
+      "append_sent": 1504,
+      "append_recv": 1218,
+      "elections_started": 1,
+      "log_truncations": 0,
+      "leaders_seen": [
+        "n11"
+      ],
+      "op_latency_p50_ms": 77.95,
+      "op_latency_p99_ms": 124.43,
+      "faults": {
+        "messages_sent": 2728,
+        "messages_dropped_by_loss": 534,
+        "messages_dropped_by_partition": 0,
+        "messages_dropped_target_down": 0,
+        "messages_dropped_by_drop_first": 0,
+        "messages_delayed": 2194,
+        "injected_delay_total_ms": 4442.507
+      },
+      "latency_histogram": {
+        "count": 2194,
+        "p50": 2.032,
+        "p99": 2.983,
+        "max": 3.0
+      }
+    }
+  },
+  "notes": [],
+  "machine": {
+    "host": "LAPTOP-2691DIDN",
+    "os": "Windows 11 (10.0.26300)",
+    "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+    "cpu_count": 32,
+    "python": "3.12.14",
+    "python_impl": "CPython",
+    "seed": 20261026,
+    "experiment": "E5_packet_loss",
+    "started_at": "2026-12-04 20:47:50",
+    "duration_s": 12.73,
+    "injection_params": {
+      "loss": 0.2,
+      "ops": 150,
+      "timeout_s": 5.0,
+      "replicas": 5
+    }
+  }
+}

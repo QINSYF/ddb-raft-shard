@@ -1,0 +1,94 @@
+{
+  "exp_id": "E7",
+  "name": "reshard_3_to_4",
+  "passed": true,
+  "criterion": "一致性哈希 N=3→4 实测迁移比例与理论值 (4-3)/4 = 25% 的偏差 ≤ 3 个百分点；迁移后数据不丢不重",
+  "data": {
+    "injection": {
+      "rows": 3000,
+      "from_n": 3,
+      "to_n": 4,
+      "strategy": "hash",
+      "batch": 200
+    },
+    "moved_rows": 682,
+    "total_rows": 3000,
+    "actual_ratio": 0.2273,
+    "theoretical_ratio": 0.25,
+    "deviation_pp": 2.267,
+    "verify_ok": true,
+    "checksum_equal": true,
+    "summary": {
+      "before": {
+        "per_shard": [
+          993,
+          1121,
+          886
+        ],
+        "rows": 3000,
+        "checksum": "290d2f8864c653ab"
+      },
+      "after": {
+        "per_shard": [
+          775,
+          857,
+          686,
+          682
+        ],
+        "rows": 3000,
+        "checksum": "290d2f8864c653ab"
+      },
+      "migration_report": {
+        "table": "t",
+        "old_n": 3,
+        "new_n": 4,
+        "total_rows": 3000,
+        "moved_rows": 682,
+        "actual_ratio": 0.2273,
+        "theoretical_ratio": 0.25,
+        "per_target": {
+          "3": 682
+        },
+        "duration_ms": 645.64
+      },
+      "verify": {
+        "per_shard": [
+          775,
+          857,
+          686,
+          682
+        ],
+        "total": 3000,
+        "misplaced": 0,
+        "expected_total": null,
+        "ok": true
+      },
+      "per_key_churn": 0.2273,
+      "modulo_counterfactual_ratio": 0.7443,
+      "reshard_s": 0.65,
+      "load_s": 6.65,
+      "import_batches": 4,
+      "new_rows_transferred": 0
+    }
+  },
+  "notes": [],
+  "machine": {
+    "host": "LAPTOP-2691DIDN",
+    "os": "Windows 11 (10.0.26300)",
+    "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+    "cpu_count": 32,
+    "python": "3.12.14",
+    "python_impl": "CPython",
+    "seed": 20261026,
+    "experiment": "E7_reshard_3_to_4",
+    "started_at": "2026-12-04 20:48:05",
+    "duration_s": 8.43,
+    "injection_params": {
+      "rows": 3000,
+      "from_n": 3,
+      "to_n": 4,
+      "strategy": "hash",
+      "batch": 200
+    }
+  }
+}

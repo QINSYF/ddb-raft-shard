@@ -1,0 +1,41 @@
+{
+  "exp_id": "E6",
+  "name": "sql_parity",
+  "passed": true,
+  "criterion": "至少 30 条跨分片查询/聚合/JOIN 结果与 SQLite 基线 100% 一致",
+  "data": {
+    "injection": {
+      "customers": 50,
+      "orders": 300,
+      "clusters": 3
+    },
+    "queries_total": 39,
+    "queries_matched": 39,
+    "comparison_rule": "有 ORDER BY：按 ORDER BY 键分组后比较，组内按整行排序（消除并列组内顺序）；无 ORDER BY：整体多重集比较；列名按去表别名前缀后对齐到 SQLite 列序",
+    "null_order_diff": 1,
+    "failures": [],
+    "refused_total": 4,
+    "refused_ok": 4,
+    "order_checked": 4
+  },
+  "notes": [
+    "ORDER BY 含并列值时，本系统与 SQLite 的并列组内部顺序可能不同，属 SQL 标准允许的不确定性；比对时已按 ORDER BY 键分组消除该差异。"
+  ],
+  "machine": {
+    "host": "LAPTOP-2691DIDN",
+    "os": "Windows 11 (10.0.26300)",
+    "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+    "cpu_count": 32,
+    "python": "3.12.14",
+    "python_impl": "CPython",
+    "seed": 20261026,
+    "experiment": "E6_sql_parity",
+    "started_at": "2026-12-04 20:47:55",
+    "duration_s": 4.09,
+    "injection_params": {
+      "customers": 50,
+      "orders": 300,
+      "clusters": 3
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "sql": "SELECT * FROM customers WHERE city = 'bj' OR score > 90",
+    "why": "OR 连接（仅支持 AND 合取）",
+    "rejected": true,
+    "error": "SQL 错误：语句尾部有多余记号：('ident', 'OR')"
+  },
+  {
+    "sql": "SELECT * FROM customers c JOIN orders o ON o.cid = c.id JOIN orders o2 ON o2.cid = c.id",
+    "why": "三表 JOIN",
+    "rejected": true,
+    "error": "SQL 错误：语句尾部有多余记号：('ident', 'JOIN')"
+  },
+  {
+    "sql": "SELECT city, COUNT(*) AS n FROM customers GROUP BY city HAVING n > 5",
+    "why": "HAVING（不支持）",
+    "rejected": true,
+    "error": "SQL 错误：语句尾部有多余记号：('ident', 'HAVING')"
+  },
+  {
+    "sql": "SELECT id FROM customers ORDER BY score + 1",
+    "why": "ORDER BY 表达式",
+    "rejected": true,
+    "error": "SQL 错误：语句尾部有多余记号：('op', '+')"
+  }
+]

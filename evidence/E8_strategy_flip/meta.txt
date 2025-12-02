@@ -1,0 +1,11 @@
+host: LAPTOP-2691DIDN
+os: Windows 11 (10.0.26300)
+cpu: AMD Ryzen 9 8940HX with Radeon Graphics
+cpu_count: 32
+python: 3.12.14
+python_impl: CPython
+seed: 20261026
+experiment: E8_strategy_flip
+started_at: 2026-12-04 20:48:08
+duration_s: 1.63
+injection_params: {'M': 600, 'N': 9, 'sweep_m': [100, 150, 200, 250, 300, 350, 400, 500, 600, 800], 'predicted_m_star': 300.0, 'replicas': 1, 'num_groups': 9}

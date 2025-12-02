@@ -1,0 +1,792 @@
+[
+  {
+    "run": 0,
+    "crashed": "n12",
+    "crashed_term": 8,
+    "entries_before_crash": 206,
+    "new_leader": "n14",
+    "new_leader_term": 10,
+    "new_commit_index": 207,
+    "new_log_last_index": 207,
+    "crashed_log_tail": [
+      {
+        "index": 195,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 196,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 197,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 198,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 199,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 200,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 201,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 202,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 203,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 204,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 205,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 206,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      }
+    ],
+    "new_leader_log_tail": [
+      {
+        "index": 196,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 197,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 198,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 199,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 200,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 201,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 202,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 203,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 204,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 205,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 206,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 207,
+        "term": 10,
+        "op": "NOOP",
+        "committed": true
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "crashed": "n13",
+    "crashed_term": 10,
+    "entries_before_crash": 209,
+    "new_leader": "n15",
+    "new_leader_term": 12,
+    "new_commit_index": 210,
+    "new_log_last_index": 210,
+    "crashed_log_tail": [
+      {
+        "index": 198,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 199,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 200,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 201,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 202,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 203,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 204,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 205,
+        "term": 10,
+        "op": "NOOP",
+        "committed": true
+      },
+      {
+        "index": 206,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 207,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 208,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 209,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      }
+    ],
+    "new_leader_log_tail": [
+      {
+        "index": 199,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 200,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 201,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 202,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 203,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 204,
+        "term": 8,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 205,
+        "term": 10,
+        "op": "NOOP",
+        "committed": true
+      },
+      {
+        "index": 206,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 207,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 208,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 209,
+        "term": 10,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 210,
+        "term": 12,
+        "op": "NOOP",
+        "committed": true
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "crashed": "n13",
+    "crashed_term": 27,
+    "entries_before_crash": 223,
+    "new_leader": "n15",
+    "new_leader_term": 28,
+    "new_commit_index": 224,
+    "new_log_last_index": 224,
+    "crashed_log_tail": [
+      {
+        "index": 212,
+        "term": 27,
+        "op": "NOOP",
+        "committed": true
+      },
+      {
+        "index": 213,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 214,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 215,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 216,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 217,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 218,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 219,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 220,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 221,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 222,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 223,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      }
+    ],
+    "new_leader_log_tail": [
+      {
+        "index": 213,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 214,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 215,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 216,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 217,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 218,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 219,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 220,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 221,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 222,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 223,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 224,
+        "term": 28,
+        "op": "NOOP",
+        "committed": true
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "crashed": "n12",
+    "crashed_term": 27,
+    "entries_before_crash": 214,
+    "new_leader": "n13",
+    "new_leader_term": 28,
+    "new_commit_index": 215,
+    "new_log_last_index": 215,
+    "crashed_log_tail": [
+      {
+        "index": 203,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 204,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 205,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 206,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 207,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 208,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 209,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 210,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 211,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 212,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 213,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 214,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      }
+    ],
+    "new_leader_log_tail": [
+      {
+        "index": 204,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 205,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 206,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 207,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 208,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 209,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 210,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 211,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 212,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 213,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 214,
+        "term": 27,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 215,
+        "term": 28,
+        "op": "NOOP",
+        "committed": true
+      }
+    ]
+  },
+  {
+    "run": 4,
+    "crashed": "n13",
+    "crashed_term": 4,
+    "entries_before_crash": 203,
+    "new_leader": "n12",
+    "new_leader_term": 5,
+    "new_commit_index": 204,
+    "new_log_last_index": 204,
+    "crashed_log_tail": [
+      {
+        "index": 192,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 193,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 194,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 195,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 196,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 197,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 198,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 199,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 200,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 201,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 202,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 203,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      }
+    ],
+    "new_leader_log_tail": [
+      {
+        "index": 193,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 194,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 195,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 196,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 197,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 198,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 199,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 200,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 201,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 202,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 203,
+        "term": 4,
+        "op": "PUT_ROWS",
+        "committed": true
+      },
+      {
+        "index": 204,
+        "term": 5,
+        "op": "NOOP",
+        "committed": true
+      }
+    ]
+  }
+]

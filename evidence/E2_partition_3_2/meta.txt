@@ -1,0 +1,11 @@
+host: LAPTOP-2691DIDN
+os: Windows 11 (10.0.26300)
+cpu: AMD Ryzen 9 8940HX with Radeon Graphics
+cpu_count: 32
+python: 3.12.14
+python_impl: CPython
+seed: 20261026
+experiment: E2_partition_3_2
+started_at: 2026-12-04 20:46:37
+duration_s: 45.02
+injection_params: {'n_keys': 100, 'phase_a_writes': 20, 'phase_b_writes': 20, 'replicas': 5, 'minority_put_timeout_s': 1.5, 'faults': {'messages_sent': 9698, 'messages_dropped_by_loss': 0, 'messages_dropped_by_partition': 3388, 'messages_dropped_target_down': 0, 'messages_dropped_by_drop_first': 0, 'messages_delayed': 6310, 'injected_delay_total_ms': 12661.32}}

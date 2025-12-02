@@ -1,0 +1,11 @@
+host: LAPTOP-2691DIDN
+os: Windows 11 (10.0.26300)
+cpu: AMD Ryzen 9 8940HX with Radeon Graphics
+cpu_count: 32
+python: 3.12.14
+python_impl: CPython
+seed: 20261026
+experiment: E3_cross_term_commit
+started_at: 2026-12-04 20:46:40
+duration_s: 1.33
+injection_params: {}

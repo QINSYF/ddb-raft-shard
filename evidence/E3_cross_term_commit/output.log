@@ -1,0 +1,25 @@
+===== 实验 E3：cross_term_commit =====
+判定标准（运行前写定）：构造旧任期条目被多数派复制但未提交的序列；新 Leader 不得仅凭副本计数提交它，必须以当前任期条目为链提交
+开始时间：2026-12-04 20:46:37
+场景 1 构造日志（index, term）：{'n1': [(1, 1), (2, 1), (3, 1)], 'n2': [(1, 1), (2, 1), (3, 1)], 'n3': [(1, 1)]}  —— 索引 2、3 是任期 1 的条目，n1+n2 已复制（2/3 多数派），但都未提交
+[正确实现] advance_commit(current_term=2, match=[3,3,0], majority=2) -> False，commit_index 保持 0
+[正确实现] 追加任期 2 NOOP 并复制给 n2 后 advance_commit(2,[4,4,0],2) -> True，commit_index = 4（顺带提交旧任期条目 2、3）
+场景 2 构造日志：{'n1': [(1, 1), (2, 1), (3, 1)], 'n2': [(1, 1), (2, 1)], 'n3': [(1, 1), (2, 1), (3, 1)]}（n2 索引 2 已被覆盖）
+[错误实现] 只看副本计数：_wrong_advance_commit(match=[2,0], majority=2) -> True，commit_index = 2（这就是被禁止的提交）
+[正确实现] 同样的前缀 advance_commit(2, [2,0], 2) -> False，commit_index = 0（拒绝提交旧任期条目）
+
+（前缀条件, commit_index, 是否符合跨任期规则）
+  场景1 旧任期条目 + 只有副本计数（正确实现）                 commit_index=0 正确
+  场景1 追加当前任期 NOOP 后再提交                     commit_index=4 正确
+  场景2 只看副本计数（错误实现）                         commit_index=2 错误（被禁止）
+  场景2 同样前缀（正确实现）                           commit_index=0 正确
+
+真实集群：5 条写入后崩溃 n11(term 1)，新 Leader = n12(term 2)，就绪耗时 344.0 ms
+真实集群各存活节点日志 (index, term)：{'n12': [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (7, 2)], 'n13': [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (7, 2)]}
+新 Leader 日志尾部：[{'index': 5, 'term': 1, 'op': 'PUT_ROWS', 'committed': True}, {'index': 6, 'term': 1, 'op': 'PUT_ROWS', 'committed': True}, {'index': 7, 'term': 2, 'op': 'NOOP', 'committed': True}]；commit=7/last=7
+新 Leader 的提交推进轨迹（前 3 条）：[{'t': 0.984, 'from': 5, 'to': 7, 'matches': [7, 0]}]
+新 Leader 的副本计数观测（前 3 条）：[{'t': 0.984, 'index': 7, 'term': 2, 'copied': 2, 'committed': False}]
+崩溃后 5/5 条写入仍可读
+
+结束时间：2026-12-04 20:46:39，耗时 1.3 s
+结论：通过

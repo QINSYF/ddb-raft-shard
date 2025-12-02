@@ -1,0 +1,446 @@
+{
+  "skew": [
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2254.79,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1969.97,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n13",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2159.15,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2284.64,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2255.72,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2319.4,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2300.63,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1974.78,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n13",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2133.35,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2256.99,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    }
+  ],
+  "control": [
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1954.89,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n13",
+      "new_leader_term": 3,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2072.65,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1962.06,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1984.34,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 3,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2406.1,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1948.5,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 3,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1955.76,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 110.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1971.53,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -2034.48,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    },
+    {
+      "old_leader": "n11",
+      "new_leader": "n12",
+      "new_leader_term": 2,
+      "new_put_ok": true,
+      "old_lease_remain_ms": -1958.29,
+      "old_lease_confirmed": false,
+      "observed": {
+        "ok": 0,
+        "stale": 0,
+        "paths": {},
+        "errs": {
+          "read index timeout": 10
+        },
+        "served_ms": 0.0,
+        "first_read_after_lin_ms": 109.0
+      },
+      "readindex_control_ok": 0,
+      "readindex_control_errors": {
+        "read index timeout": 5
+      }
+    }
+  ]
+}

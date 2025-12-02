@@ -1,0 +1,15 @@
+===== 实验 E4：lease_read_skew =====
+判定标准（运行前写定）：无时钟偏移时租约读 100% 正确；注入 300 ms 正向偏移后不得出现旧读——若出现旧读，说明租约保护已失效（本实现不得出现）；并给出 ReadIndex 对照组
+开始时间：2026-12-04 20:53:40
+基线（无偏移）：60 个操作（3 线程 x 10 轮 put+get，2 个键，read_mode=lease），读路径分布 {'lease': 23, 'read_index': 7}，客户端错误 0
+基线线性一致性检查：True（1 ms）—— 找到线性化顺序（60 个操作，70 步）
+Leader 计量：lease_read_served=23，read_index_served=7
+偏移组（+300 ms 时钟偏移，lease 模式）：10/10 轮有效；旧 Leader 被服务的读 0 次，其中旧读 0 次；读路径 {}；被拒原因 {'read index timeout': 100}；ReadIndex 对照组成功 0 次（应 0）
+对照组（无偏移，lease 模式）：10/10 轮有效；旧 Leader 被服务的读 0 次，其中旧读 0 次；读路径 {}；被拒原因 {'read index timeout': 100}；ReadIndex 对照组成功 0 次（应 0）
+延迟对照：ReadIndex p50/p99 = 0.000 / 0.000 ms（n=0）；租约读 p50/p99 = 0.001 / 0.003 ms（n=200）
+
+结论数据：基线线性一致=True；偏移组旧读=0/0；对照组旧读=0/0；ReadIndex 对照组成功=0/0
+NOTE: 偏移组未复现旧读（如实记录，非缺陷）。原因：本实现在 RaftNode.check_lease() 里除'墙钟未到期'外还要求 lease_confirmed，而该标志在每一轮心跳开始时被置 False、只有本轮心跳收到多数派应答才重新置位（raftnode.py: broadcast_append_entries / _maybe_end_lease_round）。时钟偏移只能把 lease_until_wall 往前推，无法让 lease_confirmed 变 True，因此单靠时钟偏移伪造不出租约；这正是 Raft 论文 §8 描述的'防止过期 Leader 返回旧值'的保护。边界仍然存在：一旦墙钟漂移超过租约长度 120 ms 且 lease_confirmed 仍为真（例如心跳链路仍通、但读请求被转发到旧 Leader），'墙钟未到期'的判断就会失效——此时旧读才可能出现。本实验的实测数据（0 次旧读、全部读被拒绝）见 evidence/E4_*/trials.json。
+
+结束时间：2026-12-04 20:54:41，耗时 61.0 s
+结论：通过

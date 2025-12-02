@@ -1,0 +1,11 @@
+m,kind,est_rows,B_pred_rows,C_pred_rows,measured_broadcast_rows,measured_repartition_rows,actual_transferred_rows,result_rows,elapsed_ms
+100,broadcast_join,900,900,2100,900,0,1630,30,4.06
+150,broadcast_join,1350,1350,2250,1350,0,2130,30,5.598
+200,broadcast_join,1800,1800,2400,1800,0,2630,30,7.112
+250,broadcast_join,2250,2250,2550,2250,0,3130,30,5.119
+300,broadcast_join,2700,2700,2700,2700,0,3630,30,6.15
+350,repartition_join,2850,3150,2850,0,950,1930,30,5.034
+400,repartition_join,3000,3600,3000,0,1000,2030,30,6.382
+500,repartition_join,3300,4500,3300,0,1100,2230,30,5.679
+600,repartition_join,3600,5400,3600,0,1200,2430,30,6.125
+800,repartition_join,4200,5400,4200,0,1400,2830,30,6.648

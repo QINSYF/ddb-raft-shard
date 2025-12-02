@@ -1,0 +1,89 @@
+{
+  "exp_id": "E1",
+  "name": "leader_crash",
+  "passed": true,
+  "criterion": "选举耗时 < 3 s，且崩溃前已向客户端确认的 N 条写入在崩溃后 100% 可读且值不变",
+  "data": {
+    "injection": {
+      "runs": 5,
+      "keys_per_run": 200,
+      "replicas": 5,
+      "put_timeout_s": 5.0,
+      "election_timeout_ms": 150.0,
+      "heartbeat_interval_ms": 30.0
+    },
+    "elections_ms": [
+      641.0,
+      437.0,
+      281.0,
+      328.0,
+      312.0
+    ],
+    "durability_ok": true,
+    "catchup_ms": [
+      63.0,
+      78.0,
+      32.0,
+      47.0,
+      62.0
+    ],
+    "put_latency_p50": 78.092,
+    "put_latency_p99": 540.017,
+    "summary": {
+      "runs": 5,
+      "keys_per_run": 200,
+      "total_confirmed_writes": 1000,
+      "election_ms": [
+        641.0,
+        437.0,
+        281.0,
+        328.0,
+        312.0
+      ],
+      "election_mean_ms": 399.8,
+      "election_max_ms": 641.0,
+      "catchup_ms": [
+        63.0,
+        78.0,
+        32.0,
+        47.0,
+        62.0
+      ],
+      "catchup_mean_ms": 56.4,
+      "durability_ok": true,
+      "durability_ratio": 1.0,
+      "reads_checked": 1000,
+      "wrong_values": 0,
+      "lost_keys": [],
+      "put_latency_p50_ms": 78.092,
+      "put_latency_p99_ms": 540.017,
+      "get_latency_p50_ms": 0.008,
+      "get_latency_p99_ms": 0.814,
+      "election_params": {
+        "election_timeout_ms": 150.0,
+        "heartbeat_interval_ms": 30.0
+      }
+    }
+  },
+  "notes": [],
+  "machine": {
+    "host": "LAPTOP-2691DIDN",
+    "os": "Windows 11 (10.0.26300)",
+    "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+    "cpu_count": 32,
+    "python": "3.12.14",
+    "python_impl": "CPython",
+    "seed": 20261026,
+    "experiment": "E1_leader_crash",
+    "started_at": "2026-12-04 20:45:51",
+    "duration_s": 97.99,
+    "injection_params": {
+      "runs": 5,
+      "keys_per_run": 200,
+      "replicas": 5,
+      "put_timeout_s": 5.0,
+      "election_timeout_ms": 150.0,
+      "heartbeat_interval_ms": 30.0
+    }
+  }
+}

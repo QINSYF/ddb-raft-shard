@@ -1,0 +1,273 @@
+{
+  "exp_id": "E8",
+  "name": "strategy_flip",
+  "passed": true,
+  "criterion": "广播与重分区的实测临界点小表行数落在理论值 k·M/(N−k) 的 ±20% 内",
+  "data": {
+    "injection": {
+      "M": 600,
+      "N": 9,
+      "sweep_m": [
+        100,
+        150,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600,
+        800
+      ],
+      "predicted_m_star": 300.0,
+      "replicas": 1,
+      "num_groups": 9
+    },
+    "m_star": 300.0,
+    "m_obs": 350,
+    "m_obs_interval": [
+      300,
+      350
+    ],
+    "deviation": 0.08333333333333333,
+    "samples": [
+      {
+        "m": 100,
+        "M": 600,
+        "small_rows": 100,
+        "kind": "broadcast_join",
+        "shape": "B_broadcast",
+        "est_rows": 900,
+        "B_pred_rows": 900,
+        "C_pred_rows": 2100,
+        "measured_broadcast_rows": 900,
+        "measured_repartition_rows": 0,
+        "actual_transferred_rows": 1630,
+        "by_stage": {
+          "scan": 700,
+          "broadcast_copy": 900,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 4.06
+      },
+      {
+        "m": 150,
+        "M": 600,
+        "small_rows": 150,
+        "kind": "broadcast_join",
+        "shape": "B_broadcast",
+        "est_rows": 1350,
+        "B_pred_rows": 1350,
+        "C_pred_rows": 2250,
+        "measured_broadcast_rows": 1350,
+        "measured_repartition_rows": 0,
+        "actual_transferred_rows": 2130,
+        "by_stage": {
+          "scan": 750,
+          "broadcast_copy": 1350,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 5.598
+      },
+      {
+        "m": 200,
+        "M": 600,
+        "small_rows": 200,
+        "kind": "broadcast_join",
+        "shape": "B_broadcast",
+        "est_rows": 1800,
+        "B_pred_rows": 1800,
+        "C_pred_rows": 2400,
+        "measured_broadcast_rows": 1800,
+        "measured_repartition_rows": 0,
+        "actual_transferred_rows": 2630,
+        "by_stage": {
+          "scan": 800,
+          "broadcast_copy": 1800,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 7.112
+      },
+      {
+        "m": 250,
+        "M": 600,
+        "small_rows": 250,
+        "kind": "broadcast_join",
+        "shape": "B_broadcast",
+        "est_rows": 2250,
+        "B_pred_rows": 2250,
+        "C_pred_rows": 2550,
+        "measured_broadcast_rows": 2250,
+        "measured_repartition_rows": 0,
+        "actual_transferred_rows": 3130,
+        "by_stage": {
+          "scan": 850,
+          "broadcast_copy": 2250,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 5.119
+      },
+      {
+        "m": 300,
+        "M": 600,
+        "small_rows": 300,
+        "kind": "broadcast_join",
+        "shape": "B_broadcast",
+        "est_rows": 2700,
+        "B_pred_rows": 2700,
+        "C_pred_rows": 2700,
+        "measured_broadcast_rows": 2700,
+        "measured_repartition_rows": 0,
+        "actual_transferred_rows": 3630,
+        "by_stage": {
+          "scan": 900,
+          "broadcast_copy": 2700,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 6.15
+      },
+      {
+        "m": 350,
+        "M": 600,
+        "small_rows": 350,
+        "kind": "repartition_join",
+        "shape": "C_repartition",
+        "est_rows": 2850,
+        "B_pred_rows": 3150,
+        "C_pred_rows": 2850,
+        "measured_broadcast_rows": 0,
+        "measured_repartition_rows": 950,
+        "actual_transferred_rows": 1930,
+        "by_stage": {
+          "scan": 950,
+          "shuffle_left": 600,
+          "shuffle_right": 350,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 5.034
+      },
+      {
+        "m": 400,
+        "M": 600,
+        "small_rows": 400,
+        "kind": "repartition_join",
+        "shape": "C_repartition",
+        "est_rows": 3000,
+        "B_pred_rows": 3600,
+        "C_pred_rows": 3000,
+        "measured_broadcast_rows": 0,
+        "measured_repartition_rows": 1000,
+        "actual_transferred_rows": 2030,
+        "by_stage": {
+          "scan": 1000,
+          "shuffle_left": 600,
+          "shuffle_right": 400,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 6.382
+      },
+      {
+        "m": 500,
+        "M": 600,
+        "small_rows": 500,
+        "kind": "repartition_join",
+        "shape": "C_repartition",
+        "est_rows": 3300,
+        "B_pred_rows": 4500,
+        "C_pred_rows": 3300,
+        "measured_broadcast_rows": 0,
+        "measured_repartition_rows": 1100,
+        "actual_transferred_rows": 2230,
+        "by_stage": {
+          "scan": 1100,
+          "shuffle_left": 600,
+          "shuffle_right": 500,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 5.679
+      },
+      {
+        "m": 600,
+        "M": 600,
+        "small_rows": 600,
+        "kind": "repartition_join",
+        "shape": "C_repartition",
+        "est_rows": 3600,
+        "B_pred_rows": 5400,
+        "C_pred_rows": 3600,
+        "measured_broadcast_rows": 0,
+        "measured_repartition_rows": 1200,
+        "actual_transferred_rows": 2430,
+        "by_stage": {
+          "scan": 1200,
+          "shuffle_left": 600,
+          "shuffle_right": 600,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 6.125
+      },
+      {
+        "m": 800,
+        "M": 600,
+        "small_rows": 800,
+        "kind": "repartition_join",
+        "shape": "C_repartition",
+        "est_rows": 4200,
+        "B_pred_rows": 5400,
+        "C_pred_rows": 4200,
+        "measured_broadcast_rows": 0,
+        "measured_repartition_rows": 1400,
+        "actual_transferred_rows": 2830,
+        "by_stage": {
+          "scan": 1400,
+          "shuffle_left": 600,
+          "shuffle_right": 800,
+          "aggregate_result": 30
+        },
+        "result_rows": 30,
+        "elapsed_ms": 6.648
+      }
+    ]
+  },
+  "notes": [],
+  "machine": {
+    "host": "LAPTOP-2691DIDN",
+    "os": "Windows 11 (10.0.26300)",
+    "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+    "cpu_count": 32,
+    "python": "3.12.14",
+    "python_impl": "CPython",
+    "seed": 20261026,
+    "experiment": "E8_strategy_flip",
+    "started_at": "2026-12-04 20:48:08",
+    "duration_s": 1.63,
+    "injection_params": {
+      "M": 600,
+      "N": 9,
+      "sweep_m": [
+        100,
+        150,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600,
+        800
+      ],
+      "predicted_m_star": 300.0,
+      "replicas": 1,
+      "num_groups": 9
+    }
+  }
+}

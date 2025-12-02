@@ -1,0 +1,16 @@
+===== 实验 E5：packet_loss =====
+判定标准（运行前写定）：20% 丢包下全部已确认写入 100% 保留，且集群在 30 s 内恢复单一 Leader；记录重传/回退次数
+开始时间：2026-12-04 20:47:36
+已在 20 条有向链路上注入 20% 丢包（含 c1 组无需注入）
+写操作 150 次：已确认 150 次，未确认 0 次（未确认原因分布 {}）
+未确认的写如实记录（不计入一致性检查）：[]
+读样本 30 次：成功 30 次；值正确 30 次；失败样本 []
+单 Leader 恢复：True（12125 ms）；最大任期 1（起始 1）
+已确认写入读回缺失 0 条；最大任期 1；nextIndex 回退 0 次；AppendEntries 发送 1504 / 接收 1218；选举发起 1 次；日志截断 0 次
+故障注入统计：{'messages_sent': 2728, 'messages_dropped_by_loss': 534, 'messages_dropped_by_partition': 0, 'messages_dropped_target_down': 0, 'messages_dropped_by_drop_first': 0, 'messages_delayed': 2194, 'injected_delay_total_ms': 4442.507}
+投递延迟直方图：{'count': 2194, 'p50': 2.032, 'p99': 2.983, 'max': 3.0}
+
+判定：已确认写 150 条读回缺失 0 条（持久性 100%）；单 Leader=True；任期 1 <= 1 + 2 → True
+
+结束时间：2026-12-04 20:47:49，耗时 12.7 s
+结论：通过

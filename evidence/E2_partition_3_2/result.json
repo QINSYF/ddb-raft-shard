@@ -1,0 +1,127 @@
+{
+  "exp_id": "E2",
+  "name": "partition_3_2",
+  "passed": true,
+  "criterion": "少数派写请求 100% 被拒绝（返回 unavailable），多数派写入 100% 成功；分区恢复后全部副本 commit_index 与状态机指纹一致",
+  "data": {
+    "injection": {
+      "n_keys": 100,
+      "phase_a_writes": 20,
+      "phase_b_writes": 20,
+      "replicas": 5,
+      "minority_put_timeout_s": 1.5,
+      "faults": {
+        "messages_sent": 9698,
+        "messages_dropped_by_loss": 0,
+        "messages_dropped_by_partition": 3388,
+        "messages_dropped_target_down": 0,
+        "messages_dropped_by_drop_first": 0,
+        "messages_delayed": 6310,
+        "injected_delay_total_ms": 12661.32
+      }
+    },
+    "majority_writes_ok": 20,
+    "minority_writes_ok": 0,
+    "majority_side_still_serving_ok": 10,
+    "rvclient_writes_ok": 10,
+    "converged": true,
+    "faults": {
+      "messages_sent": 9698,
+      "messages_dropped_by_loss": 0,
+      "messages_dropped_by_partition": 3388,
+      "messages_dropped_target_down": 0,
+      "messages_dropped_by_drop_first": 0,
+      "messages_delayed": 6310,
+      "injected_delay_total_ms": 12661.32
+    },
+    "summary": {
+      "initial_leader": "n15",
+      "phase_a_sides": {
+        "majority": [
+          "n12",
+          "n13",
+          "n14"
+        ],
+        "minority": []
+      },
+      "phase_a_writes_ok": 20,
+      "phase_a_writes_total": 20,
+      "phase_a_reads_ok": 10,
+      "phase_a_reads_total": 10,
+      "phase_b_minority_leader": "n15",
+      "phase_b_minority_writes_ok": 0,
+      "phase_b_minority_writes_total": 20,
+      "phase_b_majority_side_writes_ok": 10,
+      "phase_b_majority_side_writes_total": 10,
+      "phase_b_majority_side_leader": "n12",
+      "phase_b_probe_ok_leaders": [
+        "n12"
+      ],
+      "phase_b_probe_fail_leaders": [
+        "n15"
+      ],
+      "phase_b_rvclient_writes_ok": 10,
+      "phase_b_rvclient_writes_total": 10,
+      "phase_b_rvclient_picked": "n12",
+      "phase_b_minority_read_ok": true,
+      "converged": true,
+      "convergence_ms": 344.0,
+      "commit_index": {
+        "n11": 145,
+        "n12": 145,
+        "n13": 145,
+        "n14": 145,
+        "n15": 145
+      },
+      "commit_uniform": true,
+      "fingerprint": {
+        "n11": "142:5512093922927749747",
+        "n12": "142:5512093922927749747",
+        "n13": "142:5512093922927749747",
+        "n14": "142:5512093922927749747",
+        "n15": "142:5512093922927749747"
+      },
+      "fingerprint_uniform": true,
+      "faults": {
+        "messages_sent": 9698,
+        "messages_dropped_by_loss": 0,
+        "messages_dropped_by_partition": 3388,
+        "messages_dropped_target_down": 0,
+        "messages_dropped_by_drop_first": 0,
+        "messages_delayed": 6310,
+        "injected_delay_total_ms": 12661.32
+      }
+    }
+  },
+  "notes": [
+    "相位 B 中经 RVClient 的写会落到多数派侧的新 Leader，故改为直接向少数派旧 Leader 提案来测量少数派可用性。"
+  ],
+  "machine": {
+    "host": "LAPTOP-2691DIDN",
+    "os": "Windows 11 (10.0.26300)",
+    "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+    "cpu_count": 32,
+    "python": "3.12.14",
+    "python_impl": "CPython",
+    "seed": 20261026,
+    "experiment": "E2_partition_3_2",
+    "started_at": "2026-12-04 20:46:37",
+    "duration_s": 45.02,
+    "injection_params": {
+      "n_keys": 100,
+      "phase_a_writes": 20,
+      "phase_b_writes": 20,
+      "replicas": 5,
+      "minority_put_timeout_s": 1.5,
+      "faults": {
+        "messages_sent": 9698,
+        "messages_dropped_by_loss": 0,
+        "messages_dropped_by_partition": 3388,
+        "messages_dropped_target_down": 0,
+        "messages_dropped_by_drop_first": 0,
+        "messages_delayed": 6310,
+        "injected_delay_total_ms": 12661.32
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+query_id,sql,kind,expected_rows,actual_rows,match,transferred_rows,elapsed_ms,note
+Q01,SELECT * FROM customers WHERE id = 7,单表点查（分片键等值）,1,1,True,1,0.542,
+Q02,SELECT name, score FROM customers WHERE id IN (3, 17, 42),IN 谓词,3,3,True,3,38.784,
+Q03,SELECT id, name FROM customers WHERE score IS NULL,IS NULL,7,7,True,7,47.457,
+Q04,SELECT id, name FROM customers WHERE score IS NOT NULL AND score >= 80,IS NOT NULL + 比较,7,7,True,7,15.166,
+Q05,SELECT * FROM customers WHERE name >= 'cust40',字符串范围,11,11,True,11,0.721,
+Q06,SELECT COUNT(*) AS n FROM customers,全表 COUNT(*),1,1,True,51,0.645,
+Q07,SELECT SUM(amount) AS total FROM orders,SUM,1,1,True,301,28.91,
+Q08,SELECT MIN(amount) AS lo, MAX(amount) AS hi FROM orders,MIN/MAX,1,1,True,301,47.154,
+Q09,SELECT AVG(qty) AS avg_qty FROM orders,AVG,1,1,True,301,1.434,
+Q10,SELECT AVG(score) AS avg_score FROM customers,AVG（含 NULL）,1,1,True,51,0.614,
+Q11,SELECT COUNT(score) AS n FROM customers,COUNT(列)（跳过 NULL）,1,1,True,51,0.882,
+Q12,SELECT cid, COUNT(*) AS n FROM orders WHERE amount > 250 GROUP BY cid,GROUP BY（过滤后部分聚合）,54,54,True,208,49.912,
+Q13,SELECT status, SUM(amount) AS total FROM orders GROUP BY status,GROUP BY（NULL 分组）,4,4,True,304,15.18,
+Q14,SELECT city, COUNT(*) AS n FROM customers GROUP BY city ORDER BY n DESC, city,GROUP BY + ORDER BY DESC（确定性排序）,6,6,True,56,29.087,
+Q15,SELECT status, COUNT(*) AS n, SUM(qty) AS q FROM orders GROUP BY status ORDER BY q,多聚合 + ORDER BY,4,4,True,304,17.191,
+Q16,SELECT name, score FROM customers ORDER BY score, name,ORDER BY（含 NULL，确定性排序）,50,50,True,50,0.611,
+Q17,SELECT oid, amount FROM orders WHERE amount = 99999,无命中（谓词不匹配）,0,0,True,0,1.413,
+Q18,SELECT * FROM customers c JOIN orders o ON o.cid = c.id WHERE c.id = 12,JOIN 左表点查,5,5,True,309,73.57,
+Q19,SELECT c.name, o.amount FROM customers c JOIN orders o ON o.cid = c.id WHERE o.amount > 400 AND c.city = 'bj',JOIN + 两侧 WHERE,8,8,True,108,2.732,
+Q20,SELECT c.city, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.cid = c.id GROUP BY c.city ORDER BY total DESC,JOIN + GROUP BY + ORDER BY（分组间可能有并列，按无序比对）,6,6,True,506,76.191,
+Q21,SELECT c.name, COUNT(*) AS n FROM customers c JOIN orders o ON o.cid = c.id GROUP BY c.name ORDER BY n, c.name LIMIT 1,JOIN + LIMIT（截断在确定边界）,1,1,True,550,28.464,
+Q22,SELECT c.name, SUM(o.qty) AS q FROM customers c JOIN orders o ON o.cid = c.id WHERE o.status = 'paid' GROUP BY c.name,JOIN + 字符串 WHERE,33,33,True,307,109.654,
+Q23,SELECT c.name, o.oid FROM customers c JOIN orders o ON o.cid = c.id WHERE o.cid = 30,JOIN 右表等值过滤,3,3,True,206,15.751,
+Q24,SELECT c.name, o.oid FROM customers c JOIN orders o ON o.cid = c.id WHERE c.score IS NOT NULL,JOIN + IS NOT NULL,212,212,True,684,46.609,
+Q25,SELECT COUNT(*) AS n FROM customers c JOIN orders o ON o.cid = c.id,JOIN 计数,1,1,True,501,2.237,
+Q26,SELECT o.oid, o.amount FROM orders o LIMIT 5,LIMIT（无 ORDER BY）,5,5,True,300,26.152,NULL 排序位置差异（SQLite 升序时 NULL 在前）
+Q27,SELECT name FROM customers WHERE id = 1,投影单列,1,1,True,1,0.306,
+Q28,SELECT * FROM customers WHERE id > 40,分片键范围（hash 无裁剪）,10,10,True,10,46.602,
+Q29,SELECT status, COUNT(*) AS n FROM orders WHERE cid IN (1, 2, 3, 4, 5) GROUP BY status,IN + GROUP BY,4,4,True,30,62.584,
+Q30,SELECT * FROM orders WHERE oid = 123,点查（非分片键）,1,1,True,1,16.058,
+Q31,SELECT MAX(amount) AS mx FROM orders WHERE status IS NULL,MAX + IS NULL,1,1,True,71,1.546,
+W01,UPDATE orders SET amount = amount + 1000 WHERE oid = 5,UPDATE +N,1,1,True,0,46.472
+W02,SELECT amount FROM orders WHERE oid = 5,UPDATE 后重查,1,1,True,0,1.658
+W03,UPDATE customers SET score = 50 WHERE id = 3,UPDATE 赋常量,1,1,True,0,77.937
+W04,SELECT id, score FROM customers WHERE id = 3,UPDATE 后重查（客户）,1,1,True,0,0.87
+W05,DELETE FROM orders WHERE oid = 10,DELETE 单行,1,1,True,0,78.03
+W06,SELECT * FROM orders WHERE oid = 10,DELETE 后重查,0,0,True,0,70.021
+W07,UPDATE orders SET qty = qty - 1 WHERE status = 'paid' AND amount < 60,UPDATE 谓词批量,7,7,True,0,97.995
+W08,SELECT SUM(qty) AS q FROM orders WHERE status = 'paid',UPDATE 后聚合重查,1,1,True,0,57.228
